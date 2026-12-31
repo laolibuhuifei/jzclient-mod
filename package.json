@@ -33,11 +33,11 @@
   "license": "GPL-3.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/laolibuhuifei/jzclient.git"
+    "url": "git+https://github.com/laolibuhuifei/jzclient-mod.git"
   },
-  "homepage": "https://github.com/laolibuhuifei/jzclient#readme",
+  "homepage": "https://github.com/laolibuhuifei/jzclient-mod#readme",
   "bugs": {
-    "url": "https://github.com/laolibuhuifei/jzclient/issues"
+    "url": "https://github.com/laolibuhuifei/jzclient-mod/issues"
   },
   "engines": {
     "node": ">=18"
