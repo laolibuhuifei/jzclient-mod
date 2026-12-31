@@ -1,0 +1,45 @@
+{
+  "name": "jzclient",
+  "version": "1.0.0",
+  "description": "小天才电话手表家长端 Node.js SDK：账号登录、手表管理、定位、健康、联系人、微聊收发",
+  "type": "commonjs",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "jzclient",
+    "smartwatch",
+    "kids-watch",
+    "parent-control",
+    "sdk",
+    "library",
+    "xiaotiancai",
+    "im",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "laolibuhuifei",
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laolibuhuifei/jzclient.git"
+  },
+  "homepage": "https://github.com/laolibuhuifei/jzclient#readme",
+  "bugs": {
+    "url": "https://github.com/laolibuhuifei/jzclient/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
